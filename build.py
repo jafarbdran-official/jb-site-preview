@@ -371,6 +371,7 @@ ABOUT_P2_EN = "Specialized in managing and securing digital accounts and platfor
 def about_body():
     return """
 <section style="padding-top:56px"><div class="wrap">
+  <div style="max-width:820px">
   <div class="eyebrow">%s</div>
   <h1 class="sec" style="font-size:clamp(30px,4vw,44px)">%s</h1>
   <p class="lead" style="font-size:18px;color:var(--acc)">%s</p>
@@ -387,6 +388,7 @@ def about_body():
     <div style="font-size:12px;color:var(--acc)">%s</div>
     <h3 style="margin:6px 0 0">%s</h3>
   </div>
+</div>
 </div></section>
 """ % (
         bi("عن جعفر", "About", "span"),
