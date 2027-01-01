@@ -57,7 +57,8 @@ h1.name{font-family:Amiri,"Noto Naskh Arabic",Georgia,serif;font-size:clamp(44px
 .latin{font-family:Georgia,serif;font-style:italic;font-size:clamp(20px,2.6vw,30px);color:var(--tx);opacity:.9}
 .hero2 p.lead{font-size:17px;color:var(--tx);opacity:.92;max-width:520px;margin:20px 0 26px}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px;padding-top:20px;border-top:1px solid var(--line);max-width:520px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px;padding-top:20px;border-top:1px solid var(--line)}
+.chips span{white-space:nowrap}
 .chips span{border:1px solid var(--line);color:var(--mut);padding:6px 16px;font-size:13.5px}
 
 /* generic sections */
