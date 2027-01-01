@@ -35,12 +35,6 @@ FOOT = [
 
 
 
-import re as _re
-def calligraphy(variant="v1", cls="name-svg"):
-    raw = open("assets/name-%s.svg" % variant, encoding="utf-8").read()
-    raw = raw.replace("<svg ", '<svg class="%s" aria-hidden="true" focusable="false" ' % cls, 1)
-    return raw
-
 def bi(ar, en, tag="div", cls=""):
     c = ' class="%s"' % cls if cls else ""
     return '<%s%s lang="ar">%s</%s><%s%s lang="en">%s</%s>' % (tag, c, ar, tag, tag, c, en, tag)
@@ -59,7 +53,7 @@ def head(title_ar, title_en, desc_ar, desc_en, schema, page):
 <meta property="og:title" content="{ta}">
 <meta property="og:description" content="{da}">
 <meta property="og:site_name" content="جعفر بدران | Jafar Bdran">
-<link rel="stylesheet" href="assets/style.css?v=10">
+<link rel="stylesheet" href="assets/style.css?v=11">
 <script type="application/ld+json">{schema}</script>
 </head>
 <body data-page="{page}">""".format(ta=html.escape(title_ar), da=html.escape(desc_ar),
@@ -214,7 +208,7 @@ def home_body():
   <div class="photo"></div>
   <div class="wrap"><div class="inner">
     <div class="eyebrow">%s</div>
-    <h1 class="name"><span lang="ar">%s</span><span lang="en">%s</span></h1>
+    <h1 class="name">%s</h1>
     <div class="latin">Jafar Bdran</div>
     <p class="lead">%s</p>
     <div class="cta">
@@ -307,7 +301,7 @@ def home_body():
 </div></section>
 """ % (
         bi("الموقع الرسمي", "Official website", "span"),
-        calligraphy("v1"), "جعفر بدران",
+        bi("جعفر بدران", "Jafar Bdran", "span"),
         bi("جعفر بدران، خبير في الأمن الرقمي ووسائل التواصل الاجتماعي، ومؤثر في المجال التقني.",
            "Jafar Bdran is a security and social media expert and a tech influencer.", "span"),
         bi("تقديم طلب عاجل", "Submit an urgent request", "span"),
