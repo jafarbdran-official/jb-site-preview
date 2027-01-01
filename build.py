@@ -52,7 +52,7 @@ def head(title_ar, title_en, desc_ar, desc_en, schema, page):
 <meta property="og:title" content="{ta}">
 <meta property="og:description" content="{da}">
 <meta property="og:site_name" content="جعفر بدران | Jafar Bdran">
-<link rel="stylesheet" href="assets/style.css?v=8">
+<link rel="stylesheet" href="assets/style.css?v=9">
 <script type="application/ld+json">{schema}</script>
 </head>
 <body data-page="{page}">""".format(ta=html.escape(title_ar), da=html.escape(desc_ar),
