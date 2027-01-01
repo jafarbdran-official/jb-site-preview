@@ -52,7 +52,7 @@ def head(title_ar, title_en, desc_ar, desc_en, schema, page):
 <meta property="og:title" content="{ta}">
 <meta property="og:description" content="{da}">
 <meta property="og:site_name" content="جعفر بدران | Jafar Bdran">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=3">
 <script type="application/ld+json">{schema}</script>
 </head>
 <body data-page="{page}">""".format(ta=html.escape(title_ar), da=html.escape(desc_ar),
@@ -97,7 +97,7 @@ def footer():
   </div>
   <div class="cr">%s</div>
 </div></footer>
-<script src="assets/app.js"></script>
+<script src="assets/app.js?v=3"></script>
 </body></html>
 """ % (bi("جعفر بدران — الموقع الرسمي", "Jafar Bdran — official website", "div"),
        cols, bi("© جعفر بدران. جميع الحقوق محفوظة.", "© Jafar Bdran. All rights reserved.", "span"))
