@@ -78,8 +78,8 @@ def build(font_path, tracking, erode=0, scale_y=1.0):
 
 VARIANTS=[
  ("v1","fonts/ThuluthJaliHur-Bold.ttf",-40,0,1.0),
- ("v2","fonts/ThuluthHur-Regular.ttf",110,0,1.0),
- ("v3","fonts/ThuluthHur-Regular.ttf",150,26,0.94),
+ ("v2","fonts/ThuluthHur-Regular.ttf",0,0,1.0),
+ ("v3","fonts/ThuluthHur-Regular.ttf",0,30,0.96),
 ]
 out={}
 for name,fp,track,erode,sy in VARIANTS:
