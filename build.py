@@ -34,6 +34,13 @@ FOOT = [
 ]
 
 
+
+import re as _re
+def calligraphy(variant="v1", cls="name-svg"):
+    raw = open("assets/name-%s.svg" % variant, encoding="utf-8").read()
+    raw = raw.replace("<svg ", '<svg class="%s" aria-hidden="true" focusable="false" ' % cls, 1)
+    return raw
+
 def bi(ar, en, tag="div", cls=""):
     c = ' class="%s"' % cls if cls else ""
     return '<%s%s lang="ar">%s</%s><%s%s lang="en">%s</%s>' % (tag, c, ar, tag, tag, c, en, tag)
@@ -207,7 +214,7 @@ def home_body():
   <div class="photo"></div>
   <div class="wrap"><div class="inner">
     <div class="eyebrow">%s</div>
-    <h1 class="name">%s</h1>
+    <h1 class="name"><span lang="ar">%s</span><span lang="en">%s</span></h1>
     <div class="latin">Jafar Bdran</div>
     <p class="lead">%s</p>
     <div class="cta">
@@ -300,7 +307,7 @@ def home_body():
 </div></section>
 """ % (
         bi("الموقع الرسمي", "Official website", "span"),
-        "جعفر بدران",
+        calligraphy("v1"), "جعفر بدران",
         bi("جعفر بدران، خبير في الأمن الرقمي ووسائل التواصل الاجتماعي، ومؤثر في المجال التقني.",
            "Jafar Bdran is a security and social media expert and a tech influencer.", "span"),
         bi("تقديم طلب عاجل", "Submit an urgent request", "span"),
